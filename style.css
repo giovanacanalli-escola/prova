@@ -54,3 +54,11 @@ button:hover {
     background-color: #b4befe;
     transform: scale(1.05);
 }
+
+img {
+    width: 250px;
+    height: 250px;
+    border-radius: 15%;
+
+    transform: translateY(50px);
+}
