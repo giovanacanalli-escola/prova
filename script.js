@@ -25,7 +25,7 @@ function calcular(){
         ponto3.innerHTML = part3;
     }
     else if (sorteio == 3){
-        part2++;
+        part4++;
         ponto4.innerHTML = part4;
     }
 
